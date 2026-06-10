@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary:   #0F172A;
+  --bg-surface:   #1E293B;
+  --bg-surface-2: #334155;
+  --accent:       #7C3AED;
+  --accent-light: #8B5CF6;
+  --text-primary: #F8FAFC;
+  --text-muted:   #94A3B8;
+  --border:       #334155;
+}
+
+body {
+  margin: 0;
+  background-color: #0F172A;
+  color: #F8FAFC;
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
